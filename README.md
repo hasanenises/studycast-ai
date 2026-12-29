@@ -35,3 +35,7 @@ Open [localhost:8501](http://localhost:8501), select **Örnek notları dene** to
 StudyCast accepts text-based PDFs up to 20 MB and 150 pages; scanned PDFs need OCR first. Study scripts and quizzes sample material rather than covering every page. Check the cited pages before relying on generated answers, and download anything you want to keep before closing or refreshing the workspace.
 
 Your documents stay local in local mode. Optional Gemini sends selected text and questions to Google with your consent; optional MP3 creation sends the displayed script to the online Edge-TTS service. Keep your API key private, do not share confidential documents without permission, and run the app in a trusted environment.
+
+## Technologies
+
+Python, Streamlit, pypdf, Google Gemini (optional), Edge-TTS (optional).
