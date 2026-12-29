@@ -14,16 +14,15 @@ StudyCast AI helps Turkish-speaking students find relevant passages, review stud
 
 ## Quick start
 
-Download this repository and open its folder. Install Python 3.11 or 3.12, then run these commands once on Windows:
+[**Download the Windows launcher**](https://github.com/hasanenises/studycast-ai/releases/download/windows-launcher-v1/StudyCast-AI-Windows.zip)
 
-```powershell
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
+1. Extract the ZIP to a folder.
+2. Install [Python 3.11 or 3.12](https://www.python.org/downloads/windows/) if you do not have it.
+3. Double-click **BASLAT.exe**. Choose the graphical setup on the first run to install the required packages.
 
-Double-click **run.bat** to open the application in your browser. On Linux or macOS, use the same virtual environment setup with `.venv/bin/python -m pip install -r requirements.txt`, then run `.venv/bin/python -m streamlit run app/main.py`.
+The launcher opens the app in your usual browser. No command prompt is required. Python and its packages are not bundled; first-time setup needs an Internet connection. Follow Windows security guidance when opening unsigned applications.
 
-Open [localhost:8501](http://localhost:8501), select **Örnek notları dene** to explore the sample notes, or upload your own PDF.
+Select **Örnek notları dene** to explore the built-in biology notes, or upload a PDF.
 
 ## Study your way
 
@@ -39,3 +38,5 @@ Your documents stay local in local mode. Optional Gemini sends selected text and
 ## Technologies
 
 Python, Streamlit, pypdf, Google Gemini (optional), Edge-TTS (optional).
+
+**Technology:** Python · Streamlit · PDF
